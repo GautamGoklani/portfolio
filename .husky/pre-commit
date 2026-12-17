@@ -1,0 +1,6 @@
+# Same commands as `npm run lint` and `npm run typecheck` in package.json: keep them in step.
+# Called directly, not through npm: the npm launcher on Windows needs bash, and GitHub
+# Desktop's bundled Git has none, so `npm run` there fell through to the WSL bash.exe and
+# every commit failed (2026-11-12). husky puts node_modules/.bin on PATH, so these resolve.
+eslint .
+tsc --noEmit

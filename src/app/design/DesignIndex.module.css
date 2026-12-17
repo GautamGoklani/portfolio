@@ -1,0 +1,14 @@
+.content {
+  padding-block: clamp(2.2rem, 6vw, 5.75rem) var(--sp-7);
+}
+
+.content h1 {
+  font: 950 clamp(3rem, 8vw, 7rem)/.94 var(--font-display);
+  letter-spacing: var(--tracking-display);
+}
+
+.intro {
+  margin-block: .8rem clamp(1.4rem, 3vw, 2.5rem);
+  max-width: 57ch;
+  color: var(--color-muted);
+}

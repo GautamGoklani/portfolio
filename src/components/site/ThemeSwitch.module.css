@@ -1,0 +1,40 @@
+/* 44px wide hit area around a 34×20 track (WCAG 2.2 target size). */
+.switch {
+  position: relative;
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+}
+
+.switch::before {
+  content: '';
+  width: 34px;
+  height: 20px;
+  border: var(--rule-heavy) solid var(--color-rule);
+  border-radius: 999px;
+}
+
+.knob {
+  position: absolute;
+  top: 50%;
+  left: calc(50% - 17px + 4px);
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border-radius: 50%;
+  background: var(--color-text);
+  transition: transform var(--dur) var(--ease);
+}
+
+:root[data-theme='dark'] .knob {
+  transform: translateX(14px);
+  background: var(--color-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .knob {
+    transform: translateX(14px);
+    background: var(--color-accent);
+  }
+}

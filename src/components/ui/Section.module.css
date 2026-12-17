@@ -1,0 +1,16 @@
+.section { padding-block:var(--section-space); }
+.head {
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  align-items:center;
+  gap:var(--column-space);
+  margin-bottom:clamp(1.8rem,3vw,2.6rem);
+}
+@media(max-width:740px) {
+  .head { grid-template-columns:1fr; gap:1.4rem; }
+}
+.title {
+  font:950 var(--section-heading)/1 var(--font-display);
+  text-wrap:balance;
+}
+.intro { max-width:52ch; font-size:.96rem; color:var(--color-muted); }

@@ -1,0 +1,52 @@
+.list { display:grid; }
+.card { border-top:1px solid var(--color-rule-soft); }
+.card summary {
+  display:grid;
+  grid-template-columns:11rem minmax(0,1fr) minmax(0,1.4fr) 44px;
+  align-items:center;
+  padding:1.6rem 0;
+  gap:clamp(.85rem,2vw,2rem);
+  cursor:pointer;
+  list-style:none;
+  border-radius:inherit;
+}
+.card summary::-webkit-details-marker { display:none; }
+.date {
+  width:fit-content;
+  padding:.4rem .85rem;
+  background:var(--color-card);
+  transform:rotate(-2deg);
+  font:850 .88rem var(--font-display);
+  clip-path:polygon(0 0,100% 0,98% 35%,100% 60%,98% 100%,0 100%,2% 60%,0 40%);
+}
+.list > li:nth-child(even) .date { transform:rotate(1.5deg); }
+.role { display:grid; gap:.25rem; font-size:.9rem; font-weight:650; color:var(--color-accent-text); }
+.role strong { font:900 clamp(1.25rem,1.8vw,1.6rem)/1.12 var(--font-display); letter-spacing:-.035em; color:var(--color-text); }
+.highlight,.notes { font-size:.94rem; line-height:1.55; }
+.toggle {
+  width:44px; height:44px; display:grid; place-content:center;
+  border:2px solid currentColor; border-radius:48% 55% 49% 53%;
+  transition:transform .25s,background .2s;
+}
+.toggle::before,.toggle::after { content:''; grid-area:1/1; width:17px; height:2px; background:currentColor; }
+.toggle::after { transform:rotate(90deg); }
+.card[open] .toggle { transform:rotate(45deg); }
+.card[open] .toggle,.card summary:is(:hover,:focus-visible) .toggle { background:var(--color-accent); color:var(--color-on-accent); }
+.card:has(summary:hover) { transform:translateY(-2px); box-shadow:0 5px 0 var(--color-rule-soft),0 9px 13px #53361b17; }
+.notes { display:grid; grid-template-columns:2fr 1fr; gap:1.5rem; border-top:1px solid var(--color-rule-soft); padding:clamp(1rem,2vw,1.8rem); }
+.notes h3 { margin-bottom:.5rem; font-size:1.25rem; }
+.notes p { color:var(--color-muted); font-size:.87rem; margin-block:.7rem; }
+.notes > div:first-child ul { list-style:disc; padding-left:1.1rem; }
+.notes li + li { margin-top:.45rem; }
+.tools { align-self:start; border-left:3px solid var(--color-rule-soft); padding-left:1.25rem; }
+.tools p { color:inherit; }
+@media(max-width:1000px) {
+  .card summary { grid-template-columns:1fr 44px; gap:.7rem; }
+  .toggle { grid-column:2; grid-row:1/3; }
+  .highlight { grid-column:1/-1; }
+}
+@media(max-width:720px) {
+  .notes { grid-template-columns:1fr; }
+  .card summary { padding:1rem 0; }
+  .date { font-size:.8rem; padding-inline:.55rem; }
+}

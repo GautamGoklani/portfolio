@@ -1,0 +1,14 @@
+.row {
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:baseline;
+  gap:.25rem 1rem;
+  padding-block:.65rem;
+}
+.row + .row { border-top:1px solid var(--color-rule-soft); }
+.degree { font-size:1.1rem; }
+.school,.years { color:var(--color-muted); font-size:.9rem; }
+.years { grid-area:1/2; white-space:nowrap; }
+@media(max-width:540px) {
+  .row { display:flex; flex-direction:column; }
+}

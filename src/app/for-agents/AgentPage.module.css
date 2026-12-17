@@ -1,0 +1,67 @@
+.main {
+  padding-block: clamp(2.25rem, 5.5vw, 5rem) var(--sp-7);
+}
+
+.inner {
+  max-width: 52rem;
+}
+
+.main h1 {
+  margin-bottom: .85rem;
+  font: 950 clamp(2.8rem, 7.6vw, 6.5rem)/.96 var(--font-display);
+  letter-spacing: var(--tracking-display);
+}
+
+.lead {
+  margin-bottom: 1.35rem;
+  color: var(--color-muted);
+  font-size: var(--fs-lead);
+  max-width: 52ch;
+}
+
+.main h2 {
+  margin-bottom: .5rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.main section, .main article {
+  margin-top: 1.35rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-rule-soft);
+}
+
+.main p + p, .main ul + p {
+  margin-top: .5rem;
+}
+
+.main section > div + div {
+  margin-top: .85rem;
+}
+
+.main a {
+  color: var(--color-accent-text);
+  text-decoration: underline;
+  text-underline-offset: .21em;
+}
+
+.main li + li {
+  margin-top: .25rem;
+}
+
+.main ul {
+  padding-inline-start: 1.1rem;
+  list-style: disc;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding-bottom: .4rem;
+  font-weight: 650;
+}
+
+.meta {
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+}

@@ -1,0 +1,12 @@
+/*
+ * Inline items with the slash after each one, so when a line wraps the slash
+ * stays at the end of the line it belongs to instead of starting the next.
+ */
+.list li {
+  display: inline;
+}
+
+.list li:not(:last-child)::after {
+  content: ' / ';
+  opacity: 0.6;
+}

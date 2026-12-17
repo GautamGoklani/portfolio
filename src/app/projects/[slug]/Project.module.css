@@ -1,0 +1,8 @@
+.page { padding-block:clamp(2rem,5vw,5rem); }
+.page header { margin-block:2rem; }
+.page header > span { color:var(--color-accent-text); }
+.page h1 { font-size:clamp(2.6rem,7vw,6rem); line-height:1.04; letter-spacing:-.05em; margin-top:.65rem; }
+.page img { width:100%; height:auto; }
+.page h2 { margin-top:2rem; font-size:clamp(1.5rem,3vw,2.4rem); line-height:1.15; }
+.tech { margin-block:1rem 2rem; }
+.page p { margin-block:1rem 2rem; max-width:66ch; font-size:clamp(1rem,1.5vw,1.25rem); }
