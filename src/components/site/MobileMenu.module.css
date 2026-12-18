@@ -41,3 +41,9 @@
 @media (max-width: 820px) {
   .menu { display: block; }
 }
+
+/* CSS-module keyframes are scoped, so this can't reuse the global `unfold`. */
+@media (prefers-reduced-motion: no-preference) {
+  .panel:not([hidden]) { animation: drop .2s var(--ease); }
+}
+@keyframes drop { from { opacity: 0; translate: 0 -.5rem; } }

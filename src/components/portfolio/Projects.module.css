@@ -28,3 +28,13 @@
 .actions > :hover { text-decoration:underline; text-underline-offset:.24em; }
 .actions > :first-child::after { content:""; position:absolute; inset:0; }
 .actions > a + a { position:relative; }
+/* Same reveal as section headings, plus a small zoom when the whole-row link is hovered. */
+.preview { overflow:hidden; }
+.preview img { transition:scale .4s var(--ease); }
+.row:hover .preview img, .row:focus-within .preview img { scale:1.03; }
+@media(prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:view()) {
+    .row { animation:rise linear both; animation-timeline:view(); animation-range:entry 0% entry 50%; }
+  }
+}
+@keyframes rise { from { opacity:0; translate:0 2rem; } }

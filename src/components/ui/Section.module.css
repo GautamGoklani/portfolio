@@ -14,3 +14,10 @@
   text-wrap:balance;
 }
 .intro { max-width:52ch; font-size:.96rem; color:var(--color-muted); }
+/* Scroll-linked reveal: pure CSS, so unsupported browsers and no-JS visitors just see the text. */
+@media(prefers-reduced-motion:no-preference) {
+  @supports (animation-timeline:view()) {
+    .head { animation:rise linear both; animation-timeline:view(); animation-range:entry 0% entry 60%; }
+  }
+}
+@keyframes rise { from { opacity:0; translate:0 1.5rem; } }

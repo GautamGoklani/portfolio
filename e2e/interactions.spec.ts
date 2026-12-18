@@ -52,7 +52,7 @@ test('role cards keep highlights visible and disclose role details by keyboard',
   const roles = page.locator('#experience article');
   for (const role of await roles.all()) {
     const summary = role.locator('summary');
-    const notes = role.getByText('What I did');
+    const notes = role.getByRole('heading', { name: 'Responsibilities', includeHidden: true });
     await expect(summary).toBeVisible();
     await expect(notes).toBeHidden();
     await summary.press('Enter');

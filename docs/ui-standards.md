@@ -101,7 +101,10 @@ An enhanced page meets all of these.
 7. **No action feedback patterns are needed.** There are no forms. If one is ever added (owner
    decision), results are inline `role="status"` / `role="alert"`, never toasts.
 8. **Motion with purpose.** Small and quick, if any. Everything is neutralised under
-   `prefers-reduced-motion`, and content is visible without JavaScript.
+   `prefers-reduced-motion`, and content is visible without JavaScript. In use (2026-12-18):
+   hero draw-in and folder settle, `<details>` unfold, page view transitions, hover lifts and
+   zooms, the mobile menu drop-in, and a CSS scroll-linked rise for section headings and project
+   rows (`animation-timeline: view()` behind `@supports`, so older browsers show it static).
 9. **Layout that fits.** Settled 2026-10-15: works at **320px** with no horizontal scroll or
    clipping, then at tablet and desktop widths.
 10. **Accessibility (WCAG 2.2 AA).** Semantic landmarks and headings, a skip link, visible

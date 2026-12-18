@@ -29,7 +29,7 @@ export default function Experience() {
                 </summary>
                 <div className={styles.notes}>
                   <div>
-                    <h3>What I did</h3>
+                    <h3>Responsibilities</h3>
                     <p>{job.location}{job.employment && ` · ${job.employment}`}</p>
                     <ul>{job.bullets.map(text => <li key={text}>{text}</li>)}</ul>
                   </div>
